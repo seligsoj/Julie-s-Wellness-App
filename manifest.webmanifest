@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "My Daily Wellness Tracker",
+  "short_name": "Wellness",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f4",
+  "theme_color": "#286653",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
