@@ -1,6 +1,10 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "history": [
+    {
+      "version": "1.4.0",
+      "notes": "Actual daily step counts, averages and trends; legacy step goal records retained"
+    },
     {
       "version": "1.3.0",
       "notes": "Reminder setup guide and copyable ChatGPT reminder request"
