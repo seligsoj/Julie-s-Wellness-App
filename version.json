@@ -1,6 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "history": [
+    {
+      "version": "1.4.1",
+      "notes": "Clear dated save confirmations and field-specific validation errors"
+    },
     {
       "version": "1.4.0",
       "notes": "Actual daily step counts, averages and trends; legacy step goal records retained"
